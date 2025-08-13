@@ -1,0 +1,7 @@
+pyspark==3.3.2
+apache-airflow-providers-google
+google-cloud-bigquery
+requests
+beautifulsoup4
+python-dotenv
+

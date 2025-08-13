@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "imdb-etl-project",
+  "private_key_id": "520024604477756245ce36950a6d255ab04b005a",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC5n59nz/kLqfWq\noEQ9S0HTebkolydH5/v5J1YC/ThZe5TQbgwWCaZFFaAU7tu9eOaumijuAlMaCxoj\nH9vVzaU9BNNdOeLCJA3p+d0KttGRhh3YU9nfQfQnt+I/z4iXGDM5e2lzi8g2WKq9\nIYgH8kNLEvtVOHQLMx0vrlfjOxmyfTFhZgwky5VNNaeMLP4uB5u4UE46ef+yfjtw\nyiPtSo3hXOT52WRpab54isqCtmUwFiDO6zpvoAvzoZdkn8X8BqKbE2pWBIL6fefM\nINioczWu3axhxG3rtAALuFs5nks0kO3WB1lBy5iKZX4V8QEoIncFgNyzWzU/bDzV\n5IU+bj0FAgMBAAECggEAC4FHQgnz57MrFN5GHH5zoAXlYgysVJqeVX0IqbrEKVet\ni5Wmjh8e/R0wBNwhJoc91QidDNN8DxstDYxF9eR/H18TMq4JzfqqGhxwhN978ccc\nRnI8CMhvt56AGXBliOfpFOD/UjgRuryYKIzRf5yWayrMBSYwmxkZ8ACgVect2pAo\n1flTjsTMiyAZPAC47HXgoVe38SMg8bUOFY0yVKAsduwbOdV7Sx+Gv9qsfxYb0nIj\nlZEGZcWoPxQbxKy6FpvdmHOfarUC9k6GNy4raQZ1tgAySItoQWJIuZv/8fnBbg0A\n9LbmBVvsGYdMeYgMvJBBKyutA3xh1Mow/1KU08CMAQKBgQDlyyw3kuFL7WrqrDzy\nh7R3NGmcjS0peJoVda45euGcXSQO0VPk3bsiDWqHq6qg2mUQmg3zX0zNcmMNlKyL\n4w3iDatLqNzCZFG46fkPTRNFelZAUa7w0qc4YMBmFtsbEo0v3RorBYebu5C3Vhzi\nsxLvTivRXUYMfxB4EWZF5omMhQKBgQDOyucsaxII19+jiHbbTKfG6Xjz7GHBYDWW\nYD5VeK4zPls848gbDHMgDMDysJBPdHML8IJGQdugBLAtv8j0DsPMwkT2EZZQ05bp\nUxGQr9V+OvaTuIBTU6CgGJVKmMK4pzfcno97XAhm2PPo2wWDIS1rhJu+oHzwNXQ8\nKfyplE8WgQKBgQC226lxA8GigOf+nFbXjCOQZDXSbQlOIflDMGUWunED055Y6DxB\nOCysmU53baSW4ZNg1aZaTzC3n9mwuelgW6r1gnkX+OTLD7d0VUNq6KN4OzSddCKo\n4ohMtbkExBVRAr81IlWrfHf/9g7fxXew8l0T7vmxXe7bDNXXJcljwGMeXQKBgHuO\ntK3Pk8kA4zkc8pd5p82r9n8YQBiA2cPt4ZDEOKGZon4xQ4EV4TvHIwpfAPrYg10g\n6VX9R7LG2lWbgACDSe5wLTAxtfS5WDQ1VAt1ZES2ClqdJN+k2haOWbVmrQITt8b0\nXprAlKyO+L2rEBIXosHZTA2MatpDth20oKjaWp8BAoGAVT697aIcl8JKZDVc8+0M\nJyHtobjuFJvL6Vv9GQWWEE04Tu49BWLzlFdV6Bism5XfSuwtDt9H3SCCTGg5fSUM\nQU0yC6L6fr7x6fQcnPMl3QE9913Rfme6GP+l1FtbRa6D8rGsyIbiZUAiH679TWjn\nXUEHmnx7hL2PaqWAx19dfms=\n-----END PRIVATE KEY-----\n",
+  "client_email": "airflow-bigquery-service@imdb-etl-project.iam.gserviceaccount.com",
+  "client_id": "112560056302201484926",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/airflow-bigquery-service%40imdb-etl-project.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
